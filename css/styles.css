@@ -545,4 +545,27 @@ body {
         text-align: center;
         margin-top: 0.4rem;
     }
+}/* ==========================================================================
+   AJUSTE ID 02: REFINAMIENTO DE CONTRASTE TIPOGRÁFICO Y TARJETAS (VERSIÓN 1.0)
+   ========================================================================== */
+:root {
+    --text-secondary: #343a40; /* Gris carbón oscuro: alto contraste legible */
 }
+
+.card {
+    border: 1px solid #d8e2dc; /* Borde sutil para delimitar mejor la tarjeta sobre el fondo */
+    background-color: #ffffff;
+}
+
+.card-title {
+    color: #13382d; /* Verde bosque más profundo para mayor jerarquía */
+    font-size: 1.2rem;
+    letter-spacing: -0.2px;
+}
+
+.card-text {
+    color: #2b3035; /* Texto descriptivo nítido que elimina fatiga visual */
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+

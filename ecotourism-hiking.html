@@ -12,9 +12,12 @@
         <div class="logo">
             <h1>Simijaca<span>Explore</span></h1>
         </div>
-        <nav>
+        <div class="nav-controls">
+            <button id="menu-toggle" class="hamburger-btn" aria-label="Abrir menú">☰</button>
+        </div>
+        <nav id="main-nav">
             <ul id="nav-links">
-                <li><a href="index.html" data-es="Inicio" data-en="Home">Inicio</a></li>
+                <li><a href="index.html" class="active" data-es="Inicio" data-en="Home">Inicio</a></li>
                 
                 <li class="dropdown">
                     <a href="gastronomy-dairy.html" data-es="Gastronomía" data-en="Gastronomy">Gastronomía ▾</a>
@@ -34,7 +37,7 @@
                 </li>
 
                 <li class="dropdown">
-                    <a href="ecotourism-hiking.html" class="active" data-es="Ecoturismo" data-en="Ecotourism">Ecoturismo ▾</a>
+                    <a href="ecotourism-hiking.html" data-es="Ecoturismo" data-en="Ecotourism">Ecoturismo ▾</a>
                     <ul class="dropdown-menu">
                         <li><a href="ecotourism-hiking.html" data-es="Senderismo" data-en="Hiking">Senderismo</a></li>
                         <li><a href="ecotourism-viewpoints.html" data-es="Miradores" data-en="Viewpoints">Miradores</a></li>
